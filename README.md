@@ -12,9 +12,15 @@ I design circuit boards, write embedded firmware, and test robot hardware. I stu
 - [SN.AI.l motion control](https://github.com/MatthewSak/snail-motion-control) — I designed, assembled, and tested a four-layer ESP32 motion-control board for a Jetson-powered robot at ISIR.
 - [Trajekt Sports motor test bench](https://github.com/MatthewSak/trajekt-test-bench) — I built a 15-motor fixture for repeated testing outside the main machine.
 - [VectorUSB](https://github.com/MatthewSak/vectorusb-rf) — I designed a four-layer RF readout board and firmware at GeePs.
-- [Spark camera rover](https://github.com/MatthewSak/spark-rover) — I built the rover hardware for a team 3D capture project that won first place at SummerHacks 2026.
+- [Spark camera rover](https://github.com/MatthewSak/spark-rover) — I built the rover hardware for a team 3D capture project that won first place at SummerHacks 2026. [Award coverage from TECHNATION](https://technationcanada.ca/en/news/build-under-open-skies-technations-summerhacks-2026/)
 
-[Underwater ROV system diagram and simulation plots](https://github.com/MatthewSak/underwater-rov#simulation-plots)
+### Underwater ROV hydrodynamics
+
+<a href="https://github.com/MatthewSak/underwater-rov#simulation-plots">
+  <img src="https://raw.githubusercontent.com/MatthewSak/underwater-rov/main/media/figures/hydrodynamics-overview.png" width="760" alt="Viscous CFD comparison and analytical drag curves for the underwater robot and its tether">
+</a>
+
+The plots compare viscous flow simulations and analytical drag models. [Model inputs, data, and full-size plots](https://github.com/MatthewSak/underwater-rov#simulation-plots) · [Powered pool test video](https://matthewsakhno.com/rov-pool-test-video/)
 
 ## Academic references
 
