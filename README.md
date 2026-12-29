@@ -14,6 +14,22 @@ I design circuit boards, write embedded firmware, and test robot hardware. I stu
 - [VectorUSB](https://github.com/MatthewSak/vectorusb-rf) — I designed a four-layer RF readout board and firmware at GeePs.
 - [Spark camera rover](https://github.com/MatthewSak/spark-rover) — I built the rover hardware for a team 3D capture project that won first place at SummerHacks 2026.
 
+## Academic references
+
+> “Matthew ranked 6th out of 143 students, placing him in the top 5% of the cohort”
+>
+> Reza Askari Moghadam, Associate Professor, on Electronic Circuit Simulation (2025–26)
+
+> “Work that typically takes an average student three days was completed in just one day.”
+>
+> Cyril Dahon, Associate Professor, on a mixed-signal heartbeat detection project
+
+> “16th out of 126 students”
+>
+> Frédérique Deshours, CMI EEA Director of Studies, certifying my rank in the entire second-year EEA major in semester 4
+
+[Education at Sorbonne Université](https://matthewsakhno.com/#education)
+
 ## Engineering tools
 
 KiCad, ESP32, STM32, embedded C and C++, Python, ROS 2, test automation, and electromechanical prototyping.
