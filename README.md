@@ -2,7 +2,7 @@
 
 I design circuit boards, write embedded firmware, and test robot hardware. I study electrical engineering at Sorbonne Université in Paris.
 
-**Available June–August 2027 for hardware and robotics internships.** I’m especially interested in early-stage teams in the San Francisco Bay Area.
+**Available June–August 2027 for an on-site hardware, embedded systems, or robotics internship in San Francisco.** [Availability, résumé, and contact](https://matthewsakhno.com/summer-2027-internship/)
 
 [Engineering portfolio — 12 project repositories](https://github.com/MatthewSak/engineering-portfolio) · [Website and contact](https://matthewsakhno.com/#contact) · [LinkedIn](https://www.linkedin.com/in/mattsakhno/)
 
@@ -13,6 +13,8 @@ I design circuit boards, write embedded firmware, and test robot hardware. I stu
 - [Trajekt Sports motor test bench](https://github.com/MatthewSak/trajekt-test-bench) — I built a 15-motor fixture for repeated testing outside the main machine.
 - [VectorUSB](https://github.com/MatthewSak/vectorusb-rf) — I designed a four-layer RF readout board and firmware at GeePs.
 - [Spark camera rover](https://github.com/MatthewSak/spark-rover) — I built the rover hardware for a team 3D capture project that won first place at SummerHacks 2026.
+
+[Underwater ROV system diagram and simulation plots](https://github.com/MatthewSak/underwater-rov#simulation-plots)
 
 ## Academic references
 
