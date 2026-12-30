@@ -15,7 +15,13 @@ I design circuit boards, write embedded firmware, and test robot hardware. I stu
 - [VectorUSB](https://github.com/MatthewSak/vectorusb-rf) — I designed a four-layer RF readout board and firmware at GeePs.
 - [Spark camera rover](https://github.com/MatthewSak/spark-rover) — I built the rover hardware for a team 3D capture project that won first place at SummerHacks 2026. [Award coverage from TECHNATION](https://technationcanada.ca/en/news/build-under-open-skies-technations-summerhacks-2026/)
 
-I’m currently prototyping a [12-joint quadruped](https://github.com/MatthewSak/quadruped-prototype). The CAD builds into 37 printable parts, and the first leg parts have been printed.
+### 12-joint quadruped prototype
+
+<a href="https://github.com/MatthewSak/quadruped-prototype">
+  <img src="https://raw.githubusercontent.com/MatthewSak/quadruped-prototype/d2d5424419c00b8ac75eda250eab4edd7ba5442e/docs/first-leg-print.jpg" width="640" alt="The first quadruped leg’s parts after printing on the FlashForge build plate">
+</a>
+
+I designed the split chassis and three-joint legs in Python CAD. The first leg parts are printed and the stock servo horn hole spacing has been checked. Full assembly and walking tests are pending. [CAD, print files, and report](https://github.com/MatthewSak/quadruped-prototype)
 
 ### Underwater ROV hydrodynamics
 
