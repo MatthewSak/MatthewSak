@@ -18,7 +18,7 @@ I design circuit boards, write embedded firmware, and test robot hardware. I stu
 ### 12-joint quadruped prototype
 
 <a href="https://github.com/MatthewSak/quadruped-prototype">
-  <img src="https://raw.githubusercontent.com/MatthewSak/quadruped-prototype/d2d5424419c00b8ac75eda250eab4edd7ba5442e/docs/first-leg-print.jpg" width="640" alt="The first quadruped leg’s parts after printing on the FlashForge build plate">
+  <img src="https://raw.githubusercontent.com/MatthewSak/quadruped-prototype/d2d5424419c00b8ac75eda250eab4edd7ba5442e/docs/quadruped-cad.jpg" width="640" alt="Full CAD model of the 12-joint quadruped with its open chassis and four articulated legs">
 </a>
 
 I designed the split chassis and three-joint legs in Python CAD. The first leg parts are printed and the stock servo horn hole spacing has been checked. Full assembly and walking tests are pending. [CAD, print files, and report](https://github.com/MatthewSak/quadruped-prototype)
