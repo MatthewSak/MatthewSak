@@ -11,7 +11,6 @@ I design circuit boards, write embedded firmware, and test robot hardware. I stu
 - [Underwater ROV](https://github.com/MatthewSak/underwater-rov) — I built the hull, electronics, and controls and ran powered pool tests at 2 m.
 - [Ember rover](https://github.com/MatthewSak/ember-wildfire-rover) — I built the rover, scoop mechanism, and ESP32 bench controller. [3D model](https://matthewsakhno.com/ember-wildfire-rover/#cad)
 - [SN.AI.l motion control](https://github.com/MatthewSak/snail-motion-control) — I designed, assembled, and tested a four-layer ESP32 motion-control board for a Jetson-powered robot at ISIR.
-- [Trajekt Sports motor test bench](https://github.com/MatthewSak/trajekt-test-bench) — I built a 15-motor fixture for repeated testing outside the main machine.
 - [VectorUSB](https://github.com/MatthewSak/vectorusb-rf) — I designed a four-layer RF readout board and firmware at GeePs.
 - [Spark camera rover](https://github.com/MatthewSak/spark-rover) — I built the rover hardware for a team 3D capture project that won first place at SummerHacks 2026. [Award coverage from TECHNATION](https://technationcanada.ca/en/news/build-under-open-skies-technations-summerhacks-2026/)
 
